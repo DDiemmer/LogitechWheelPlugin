@@ -5,10 +5,8 @@
 #include "GenericPlatform/IInputInterface.h"
 #include "LogitechSteeringWheelLib.h"
 #include "IInputDevice.h"
+#include "ILogitechWheelPlugin.h"
 //#include "LogitechWheelInputDevice.generated.h"
-
-
-
 
 class FLogitechWheelInputDevice : public IInputDevice
 {

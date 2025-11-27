@@ -1,7 +1,9 @@
 // Copyright 1998-2016 Epic Games, Inc. All Rights Reserved.
 
 #include "LogitechWheelInputDevice.h"
-#include "LogitechWheelPluginPrivatePCH.h"
+//#include "LogitechWheelPluginPrivatePCH.h"
+#include "CoreMinimal.h"
+#include "ILogitechWheelPlugin.h" 
 #include "LogitechSteeringWheelLib.h"
 #include "ILogitechWheelPlugin.h"
 #include "GenericPlatform/IInputInterface.h"

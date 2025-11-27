@@ -1,17 +1,13 @@
 // Copyright 1998-2016 Epic Games, Inc. All Rights Reserved.
 
 #include "LogitechBPLibrary.h"
-#include "LogitechWheelPluginPrivatePCH.h"
+//#include "LogitechWheelPluginPrivatePCH.h"
+#include "CoreMinimal.h"
+#include "ILogitechWheelPlugin.h" 
 #include "LogitechSteeringWheelLib.h"
 #include "LogitechWheelInputDevice.h"
 
 #define InputDevice ILogitechWheelPlugin::Get()
-
-ULogitechBPLibrary::ULogitechBPLibrary(const FObjectInitializer& ObjectInitializer)
-: Super(ObjectInitializer)
-{
-
-}
 
 bool ULogitechBPLibrary::WheelInit(const bool ignoreXInputControllers)
 {

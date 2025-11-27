@@ -7,19 +7,21 @@ public class LogitechWheelPlugin : ModuleRules
 {
     public LogitechWheelPlugin(ReadOnlyTargetRules Target) : base(Target)
     {
+        PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
+
         // Adiciona os caminhos de includes públicos
         PublicIncludePaths.AddRange(
             new string[] {
                 Path.Combine(ModuleDirectory, "Public"),
-                // Adicione outros diretórios de includes públicos se necessário
+                Path.Combine(ModuleDirectory, "Private")
             }
         );
         
         // Adiciona os caminhos de includes privados
         PrivateIncludePaths.AddRange(
             new string[] {
-                Path.Combine(ModuleDirectory, "Private"),
-                // Adicione outros diretórios de includes privados se necessário
+                Path.Combine(ModuleDirectory, "Public"),
+                Path.Combine(ModuleDirectory, "Private")
             }
         );
         
@@ -53,7 +55,7 @@ public class LogitechWheelPlugin : ModuleRules
 
         // Definindo o diretório base e o diretório das bibliotecas da Logitech
         string BaseDirectory = Path.GetFullPath(Path.Combine(ModuleDirectory, "..", ".."));
-        string LogitechDirectory = Path.Combine(BaseDirectory, "Logitech", "lib", Target.Platform.ToString());
+        string LogitechDirectory = Path.Combine(BaseDirectory, "LogitechWheelPlugin", "Logitech", "lib", Target.Platform.ToString());
         string[] LibraryNames = { "LogitechSteeringWheelLib" };
 
         // Adiciona o caminho para as bibliotecas

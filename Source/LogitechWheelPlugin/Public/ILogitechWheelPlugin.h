@@ -2,11 +2,11 @@
 
 #pragma once
 
+#include "CoreMinimal.h"
 #include "Modules/ModuleManager.h"
-#include "LogitechWheelPluginPrivatePCH.h"
 #include "LogitechSteeringWheelLib.h"
 #include "IInputDeviceModule.h"
-#include "ILogitechWheelPlugin.generated.h"		//must include the .generated file so we can use USTRUCT()
+#include "ILogitechWheelPlugin.generated.h"		
 
 
 typedef struct ControllerPropertiesData
